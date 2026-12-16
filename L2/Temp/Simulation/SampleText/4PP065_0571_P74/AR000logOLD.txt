@@ -1,0 +1,21 @@
+Fri Dec 11 17:09:47 2026
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Fri Dec 11 17:09:47 2026
+No ARsim registration found!
+
+Fri Dec 11 17:09:47 2026
+InstanceName: 01dd8979473cfbd0
+
+Fri Dec 11 17:09:47 2026
+WorkingDirectory: C:\Users\admin\Documents\krbo-02-23\7sem\LR2\Temp\Simulation\SampleText\4PP065_0571_P74\
+
+Fri Dec 11 17:09:47 2026
+COMMAND_COLDSTART
+
+Fri Dec 11 17:09:49 2026
+Version: D4.52
+
+Fri Dec 11 17:10:52 2026
+COMMAND_TERMINATE
+

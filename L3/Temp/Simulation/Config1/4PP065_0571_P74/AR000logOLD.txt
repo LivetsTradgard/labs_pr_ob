@@ -1,0 +1,21 @@
+Mon Dec 14 16:14:25 2026
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Mon Dec 14 16:14:25 2026
+No ARsim registration found!
+
+Mon Dec 14 16:14:25 2026
+InstanceName: 01dd8bcd0ae6fe50
+
+Mon Dec 14 16:14:25 2026
+WorkingDirectory: C:\Users\admin\Desktop\KRBO0223MIR\lab3-urtk-sdc-axis-main\lab3-urtk-sdc-axis-main\Temp\Simulation\Config1\4PP065_0571_P74\
+
+Mon Dec 14 16:14:25 2026
+COMMAND_COLDSTART
+
+Mon Dec 14 16:14:28 2026
+Version: D4.52
+
+Mon Dec 14 16:15:21 2026
+COMMAND_TERMINATE
+

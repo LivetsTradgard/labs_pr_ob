@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.5.2.102"?>
+<ProjectOptions
+  IecNamingConventions="true"
+  IecKeywordsAsStructureMembers="false"
+  IecExtendedConstants="true"
+  LogicalDirectory="C:\Users\admin\Desktop\KRBO0223MIR\lab3-urtk-sdc-axis-main\lab3-urtk-sdc-axis-main\Logical\"
+  TempDirectory="C:\Users\admin\Desktop\KRBO0223MIR\lab3-urtk-sdc-axis-main\lab3-urtk-sdc-axis-main\Temp\"
+  AutomationStudioVersion="4.5.2.102"
+  AutomationStudioEdition="Standard"
+  CrossReference="false"
+  ActiveConfiguration="Config1"
+  CreateAnsiCDeclarations="false" />

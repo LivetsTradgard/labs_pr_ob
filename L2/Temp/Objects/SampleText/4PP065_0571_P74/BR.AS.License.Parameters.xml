@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Parameters>
+  <Connection>
+    <DeviceParameters>/IF=tcpip /LOPO=11159 /SA=1</DeviceParameters>
+    <ConnectionParameters>/RT=1000 /AM=* /SDT=5 /DAIP=10.0.1.12 /REPO=11159 /ANSL=1 /PT=11169</ConnectionParameters>
+  </Connection>
+  <AsProject>
+    <ApjFullFileName>C:\Users\admin\Documents\krbo-02-23\7sem\LR2\lab2.apj</ApjFullFileName>
+    <ProjectName>lab2</ProjectName>
+    <ActiveConfigurationName>SampleText</ActiveConfigurationName>
+    <LicenseDataFolder>C:\Users\admin\Documents\krbo-02-23\7sem\LR2\Temp\Objects\SampleText\4PP065_0571_P74</LicenseDataFolder>
+  </AsProject>
+  <General>
+    <DeleteParameterFile>false</DeleteParameterFile>
+  </General>
+</Parameters>
